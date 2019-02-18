@@ -1,6 +1,3 @@
-
-## Iteración 1: Instalación y creación de Header
-
 1. Crea una aplicación con `create-react-app`
 
 `$ create-react-app kygolanding`
